@@ -1,0 +1,13 @@
+name = "standardkit-kr-api"
+main = "src/index.js"
+compatibility_date = "2026-12-24"
+workers_dev = true
+
+# Structured usage logs (console.log JSON lines: {event:"api_hit", kind, name, status, ms, country, colo, ts})
+# are retained by Workers Logs — read them in Cloudflare dashboard > Workers & Pages > standardkit-kr-api > Logs.
+[observability]
+enabled = true
+
+# Free tier v1: no secrets, no KV, no Durable Objects, no paid bindings. Total cost $0.
+[vars]
+STANDARDKIT_TIER = "free-v1"

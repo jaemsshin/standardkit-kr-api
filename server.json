@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jaemsshin/standardkit-kr-api",
+  "title": "StandardKit KR Fact API — Korean Holidays, Business Days & 2027 Rates",
+  "description": "Free, no-auth Korean holidays, business days and 2027 minimum wage & social insurance rates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://standardkit-daily.pages.dev/",
+  "repository": {
+    "url": "https://github.com/jaemsshin/standardkit-kr-api",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/jaemsshin/standardkit-kr-api/main/assets/card-kr-fact-api-kr-1080x1080.png",
+      "mimeType": "image/png",
+      "sizes": ["1080x1080"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://standardkit-kr-api.jaeuk-shin91.workers.dev/mcp"
+    }
+  ]
+}
